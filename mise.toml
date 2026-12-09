@@ -8,3 +8,12 @@ run = "bun test test/"
 [tasks.check]
 description = "Load the mod once in the installed ktrlr (needs ktrlr on this machine)"
 run = "ktrlr check agent-feed/mods/feed"
+
+[tasks.validate]
+description = "Check the plugin files against ktrlr's published JSON schemas"
+run = """
+base=https://raw.githubusercontent.com/hay-kot/ktrlr/main/api/schemas
+uvx check-jsonschema --schemafile "$base/ktrlr-plugins.schema.json" ktrlr-plugins.yaml
+uvx check-jsonschema --schemafile "$base/plugin.schema.json" agent-feed/plugin.yaml
+uvx check-jsonschema --schemafile "$base/mod.schema.json" agent-feed/mods/feed/mod.json
+"""

@@ -1,0 +1,20 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jdx/mise-action@v2
+      - run: bun test test/
+      - name: Validate plugin files against the ktrlr schemas
+        run: |
+          base=https://raw.githubusercontent.com/hay-kot/ktrlr/main/api/schemas
+          pipx run check-jsonschema --schemafile "$base/ktrlr-plugins.schema.json" ktrlr-plugins.yaml
+          pipx run check-jsonschema --schemafile "$base/plugin.schema.json" agent-feed/plugin.yaml
+          pipx run check-jsonschema --schemafile "$base/mod.schema.json" agent-feed/mods/feed/mod.json
