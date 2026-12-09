@@ -5,5 +5,5 @@ plugins:
   - name: agent-feed
     title: Agent Feed
     folder: agent-feed
-    description: "A pane of cards beside an agent's conversation or terminal, with the ktrl-feed command and the agent-feed skill."
+    description: "A pane of cards beside an agent's conversation or terminal, and the agent-feed skill that tells agents when and how to post."
     version: 0.1.0
