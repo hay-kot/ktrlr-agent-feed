@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/hay-kot/ktrlr/main/api/schemas/ktrlr-plugins.schema.json
+schema: 1
+name: ktrlr-agent-feed
+plugins:
+  - name: agent-feed
+    title: Agent Feed
+    folder: agent-feed
+    description: "A pane of cards beside an agent's conversation or terminal, with the ktrl-feed command and the agent-feed skill."
+    version: 0.1.0

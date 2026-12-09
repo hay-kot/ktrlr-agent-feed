@@ -1,0 +1,12 @@
+{
+  "place": "none",
+  "views": [{ "kind": "agent-feed", "title": "Agent Feed", "where": ["sessions"] }],
+  "palette": [
+    {
+      "title": "Open the Agent Feed beside this pane",
+      "command": "pane.split",
+      "args": { "direction": "right", "view": "agent-feed", "props": { "share": 0.3 } },
+      "words": "agent feed cards panel side"
+    }
+  ]
+}

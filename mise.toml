@@ -1,0 +1,10 @@
+[tools]
+bun = "1.4.5"
+
+[tasks.test]
+description = "Unit tests for the mod's card model"
+run = "bun test test/"
+
+[tasks.check]
+description = "Load the mod once in the installed ktrlr (needs ktrlr on this machine)"
+run = "ktrlr check agent-feed/mods/feed"

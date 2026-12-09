@@ -1,0 +1,4 @@
+# ktrlr writes these into every mod folder it loads
+agent-feed/mods/*/gpui-kit.d.ts
+agent-feed/mods/*/jsconfig.json
+node_modules/

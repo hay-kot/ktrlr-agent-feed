@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/hay-kot/ktrlr/main/api/schemas/plugin.schema.json
+schema: 1
+requires:
+  ktrlr: ">=0.1.209"
